@@ -450,6 +450,39 @@
    "file": "pins/rigid-apparel-boxes-1.jpg",
    "bytes": 172133,
    "date": "2026-11-30T18:32:11+00:00"
+  },
+  {
+   "product_id": 8132,
+   "image": 0,
+   "board": "Custom Jewellery Boxes",
+   "title": "Cardboard Jewellery Boxes",
+   "description": "A ribbon is pulled, a lid lifts cleanly away, and a ring sits centred in a foam recess against a velvet-effect interior, the box itself printed in deep navy with a gold foil logo that catches the light before anything else does. That moment costs your customer nothing extra. It costs you a decision about packaging.",
+   "link": "https://tozipackaging.com/product/cardboard-jewellery-boxes/",
+   "file": "pins/cardboard-jewellery-boxes-1.jpg",
+   "bytes": 137531,
+   "date": "2026-12-02T01:24:19+00:00"
+  },
+  {
+   "product_id": 8657,
+   "image": 0,
+   "board": "Custom Mailer Boxes",
+   "title": "Flat Mailer Boxes",
+   "description": "A slim box slides through the letterbox and lands with a satisfying weight, and your customer already knows this was not an afterthought. That precision, the exactness of a package built for exactly what it carries, is what separates a forgettable delivery from a brand moment worth repeating.",
+   "link": "https://tozipackaging.com/product/flat-mailer-boxes/",
+   "file": "pins/flat-mailer-boxes-1.jpg",
+   "bytes": 64096,
+   "date": "2026-12-02T01:24:20+00:00"
+  },
+  {
+   "product_id": 9038,
+   "image": 0,
+   "board": "Custom Rigid Boxes",
+   "title": "Book Style Rigid Boxes",
+   "description": "Run your thumb along the spine and the cover swings open with the same weighted resistance as a hardbound edition from a publisher who cares about craft. That sensation, the hinge point between anticipation and reveal, is what separates this format from every standard gifting box on the market. Book style rigid boxes are built for brands that want their packaging to carry the same authority as a first edition: considered, structured, and made to be kept.",
+   "link": "https://tozipackaging.com/product/book-style-rigid-boxes/",
+   "file": "pins/book-style-rigid-boxes-1.jpg",
+   "bytes": 150558,
+   "date": "2026-12-02T01:24:21+00:00"
   }
  ]
 }
